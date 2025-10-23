@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+            <div class="container">
+
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="assets/logo.png" alt="TravelEase Logo" width="40" height="40"
+                        class="d-inline-block align-text-top me-2">
+                    <span class="fw-bold">TravelEase</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#packages">Packages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero">
+            <h1>Your Travel Buddy — Travelease</h1>
+            <p>We’re here to make sure your trips are fun, affordable, and stress-free. Wherever you go, go with ease.
+            </p>
+            <div class="d-grid gap-2 col-6 mx-auto">
+                <a href="#packages" class=" btn btn-primary">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="mb-4">Popular Travel Packages</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/goa.jpg" class="card-img-top" alt="Goa Beach">
+                        <div class="card-body">
+                            <h5 class="card-title">Goa Getaway</h5>
+                            <p class="card-text">Relax by the beaches, enjoy vibrant nightlife, and experience the
+                                beauty of Goa.</p>
+                            <p class="price fw-bold">₹25,000 / person</p>
+                            <a href="#contact" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/dubai.jpg" class="card-img-top" alt="Dubai City">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai Adventure</h5>
+                            <p class="card-text">Explore luxury malls, desert safaris, and the dazzling skyline of
+                                Dubai.</p>
+                            <p class="price fw-bold">₹55,000 / person</p>
+                            <a href="#contact" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/paris.jpg" class="card-img-top" alt="Eiffel Tower">
+                        <div class="card-body">
+                            <h5 class="card-title">Paris Delight</h5>
+                            <p class="card-text">Experience art, romance, and history in the heart of France — Paris.
+                            </p>
+                            <p class="price fw-bold">₹70,000 / person</p>
+                            <a href="#contact" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About TravelEase</h2>
+            <div class="row align-items-center justify-content-center">
+                <div class="col-md-6">
+                    <p>TravelEase is a modern travel platform dedicated to making your trips enjoyable, hassle-free, and
+                        memorable. We provide curated travel packages tailored to your preferences.</p>
+                    <p>Our mission is to help travelers explore the world with ease, offering transparent pricing,
+                        personalized recommendations, and exceptional customer service.</p>
+                    <p>Whether it’s a relaxing beach holiday, an adventurous trip, or a cultural exploration, TravelEase
+                        ensures every journey is seamless and unforgettable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputName" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="exampleInputName" placeholder="Your Name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp" placeholder="name@example.com">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputMessage" class="form-label">Message</label>
+                            <textarea class="form-control" id="exampleInputMessage" rows="4"
+                                placeholder="Type your message here"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="card">
+            <div class="card-body">
+                <p class="card-text">&copy All rights reserved to TravelEase</p>
+                <a href="#" class="btn">Home</a>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
